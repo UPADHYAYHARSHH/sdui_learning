@@ -30,6 +30,8 @@ import urllib.request
 from pathlib import Path
 from PIL import Image, ImageOps
 
+import utils.transport
+import utils.session
 USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
     "AppleWebKit/537.36 (KHTML, like Gecko) "
